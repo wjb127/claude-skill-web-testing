@@ -1,5 +1,7 @@
 # claude-skill-web-testing
 
+> Part of [**claude-skills**](https://github.com/wjb127/claude-skills) — install everything with `/plugin marketplace add wjb127/claude-skills`
+
 A [Claude Code](https://claude.com/claude-code) skill that generates and **actually runs** Unit + Integration + E2E tests for web projects — with a strong bias toward catching the failure modes that AI-generated tests usually miss.
 
 > Generating tests is easy. Generating tests that **fail when the code is broken** is the hard part. This skill is opinionated about the second one.
